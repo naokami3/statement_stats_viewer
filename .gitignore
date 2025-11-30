@@ -67,3 +67,48 @@ yarn-debug.log*
 /storage/*
 !/storage/.keep
 /public/uploads
+
+# --- OS・エディタ設定 ---
+.DS_Store
+.vscode/
+.idea/
+.serena/
+
+# --- Docker関連 ---
+# DBのデータ永続化ディレクトリ（もしローカルにマウントしている場合）
+postgres_data/
+
+# --- Backend (Rails) ---
+# 環境変数・秘密情報（絶対にコミットしない！）
+backend/.env
+backend/.env*.local
+
+# 一時ファイル・ログ
+backend/tmp/
+backend/log/*
+!backend/log/.keep
+backend/storage/
+backend/coverage/
+
+# ローカルインストールしたGem
+backend/vendor/bundle/
+
+# --- Frontend (React) ---
+# 依存ライブラリ（巨大なので除外必須）
+frontend/node_modules/
+
+# 環境変数
+frontend/.env
+frontend/.env.local
+
+# ビルド成果物
+frontend/dist/
+frontend/build/
+
+# ログファイル
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# キャッシュ
+frontend/.eslintcache
